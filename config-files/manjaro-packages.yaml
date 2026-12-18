@@ -27,6 +27,7 @@ install:
     - gnome-power-manager # Power information & statistics app
     - gnome-system-monitor # System monitor app
     - gparted # Disk management app
+    - malcontent # Parental Controls app
     - sysprof # Kernal-based performance profiler app
     - wine # Compatibility layer for running Windows programs
     - wine-gecko # Wine's replacement for Microsoft Internet Explorer
@@ -86,7 +87,6 @@ uninstall: # After installing a minimal version of Manjaro, here are some things
     - gnome-music # Music player app
     - gnome-tour # GNOME tour app
     - gnome-user-docs # GNOME user documentation and help app
-    - malcontent # Parental Controls app
     - manjaro-hello # Manjaro Hello app
     - micro # Terminal text editor app
     - showtime # Video player app
